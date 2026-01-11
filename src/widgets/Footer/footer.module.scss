@@ -1,0 +1,68 @@
+@use '../../shared/styles' as *;
+
+.footer {
+  padding: rem(30) rem(0);
+  background-color: var(--color-dark-brown);
+}
+
+.footerTop {
+  padding-bottom: rem(15) !important;
+}
+
+.footerBottom {
+  padding-top: rem(15) !important;
+
+  p {
+    text-align: center;
+  }
+}
+
+.footerWrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: rem(10);
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+.footerInner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: rem(10);
+}
+
+.footerText {
+  color: var(--color-white);
+}
+
+.footerTextWidht {
+  width: 100%;
+
+  @include tablet-above {
+    max-width: rem(300);
+  }
+}
+
+.footerTitle {
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.footerList {
+  display: flex;
+  flex-direction: column;
+  gap: rem(7);
+}
+
+.footerLink {
+  color: var(--color-white);
+  transition: color 0.3s ease 0s;
+
+  @include hover {
+    color: var(--color-text-light);
+  }
+}

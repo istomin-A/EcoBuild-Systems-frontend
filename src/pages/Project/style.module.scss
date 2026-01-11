@@ -1,0 +1,29 @@
+@use '../../shared/styles/' as *;
+
+.project {
+  padding: fluid(50, 20) 0;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: rem(20);
+}
+
+.title {
+  font-weight: 700;
+  font-size: fluid(40, 30);
+  color: inherit;
+}
+
+.price {
+  font-weight: 600;
+  font-size: fluid(28, 18);
+  color: var(--color-button);
+}

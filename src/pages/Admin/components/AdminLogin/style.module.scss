@@ -1,0 +1,23 @@
+@use '../../../../shared/styles/' as *;
+
+.wrapper {
+  padding-block: rem(30);
+}
+
+.adminContainer {
+  max-width: rem(900);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 rem(15);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: rem(15);
+  justify-content: center;
+}
+
+.title {
+  text-align: center;
+  font-size: fluid(34, 24);
+  color: inherit;
+}

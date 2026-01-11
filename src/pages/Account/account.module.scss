@@ -1,0 +1,30 @@
+@use '../../shared/styles/' as *;
+
+.account {
+  padding: fluid(50, 20) 0;
+}
+
+.title {
+  font-size: fluid(30, 20);
+  color: inherit;
+  margin: rem(0) rem(0) fluid(20, 15) rem(0);
+}
+
+.subTitle {
+  font-size: fluid(24, 18);
+  color: inherit;
+  margin: rem(0) rem(0) fluid(20, 15) rem(0);
+}
+
+.inner {
+  display: grid;
+  gap: rem(15);
+
+  @include mobile-above {
+    grid-template-columns: repeat(auto-fill, minmax(rem(370), 1fr));
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}

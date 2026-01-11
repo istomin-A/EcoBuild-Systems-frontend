@@ -1,0 +1,24 @@
+@use '../../styles/index' as *;
+
+.images {
+  width: 100%;
+  border-radius: var(--border-radius);
+}
+
+:global(.swiper-button-next),
+:global(.swiper-button-prev) {
+  color: var(--color-grey) !important;
+  top: 50% !important;
+  width: 40px !important;
+  height: 40px !important;
+}
+
+:global(.swiper-pagination-bullet) {
+  background-color: var(--color-grey);
+  opacity: 0.5;
+}
+
+:global(.swiper-pagination-bullet-active) {
+  background-color: var(--color-grey);
+  opacity: 1;
+}

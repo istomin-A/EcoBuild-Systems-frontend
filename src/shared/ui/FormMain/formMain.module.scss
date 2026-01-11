@@ -1,0 +1,24 @@
+@use '../../styles/index' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: rem(10);
+}
+
+.input {
+  width: 100%;
+  font-size: rem(18);
+  color: var(--color-text);
+  min-height: rem(50);
+  padding: rem(7) rem(20) rem(7) rem(20);
+  border-radius: var(--border-radius);
+  border: rem(2) solid var(--color-dark-brown);
+  background-color: var(--color-back-3);
+}
+
+.formButton {
+  max-width: rem(300);
+  width: 100%;
+  margin: 0 auto;
+}

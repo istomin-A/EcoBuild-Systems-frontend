@@ -1,0 +1,83 @@
+@use '../../shared/styles' as *;
+
+.header {
+  background-color: var(--color-black-2);
+  border-bottom: rem(2) solid var(--color-grey);
+}
+
+.headerWrapper {
+  display: grid;
+  grid-template-columns: rem(200) 1fr rem(350);
+  align-items: center;
+  gap: rem(15);
+  justify-content: space-between;
+  padding-block: rem(15) !important;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.menuWrapper {
+  @include tablet-above {
+    display: contents;
+  }
+
+  @include tablet {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100%;
+    z-index: 20;
+    padding: rem(100) rem(15) rem(30) rem(15);
+    transition: right 0.3s ease 0s;
+    background-color: var(--color-black-2);
+  }
+
+  &._active {
+    right: 0;
+  }
+}
+
+.menuList {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: rem(10);
+
+  @include tablet {
+    flex-direction: column;
+  }
+}
+
+.menuLink {
+  color: var(--color-white);
+  transition: color 0.3s ease 0s;
+
+  @include hover {
+    color: var(--color-text-light);
+  }
+
+  @include tablet {
+    font-size: rem(18);
+  }
+}
+
+.buttonEnd {
+  display: flex;
+  align-items: center;
+  gap: rem(10);
+
+  @include tablet-above {
+    justify-self: end;
+  }
+
+  @include tablet {
+    position: absolute;
+    top: rem(15);
+    left: 50%;
+    translate: -50% 0;
+  }
+}

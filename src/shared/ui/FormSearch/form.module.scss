@@ -1,0 +1,39 @@
+@use '../../styles/' as *;
+
+.form {
+  position: relative;
+  width: 100%;
+}
+
+.button {
+  height: 100%;
+  padding-inline: rem(10);
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 5;
+  background-color: transparent;
+
+  @include hover {
+    .icon {
+      color: var(--color-grey-active);
+    }
+  }
+}
+
+.input {
+  width: 100%;
+  font-size: fluid(16, 14);
+  color: var(--color-text);
+  padding: rem(7) rem(50) rem(7) rem(15);
+  border-radius: var(--border-radius);
+  background-color: var(--color-grey);
+  border: rem(2) solid var(--color-button);
+}
+
+.icon {
+  @include square(rem(25));
+
+  pointer-events: none;
+  color: var(--color-text);
+}

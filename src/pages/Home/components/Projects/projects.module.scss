@@ -1,0 +1,31 @@
+@use '../../../../shared/styles/' as *;
+
+.projects {
+  padding: rem(50) 0 rem(30) 0;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: rem(10);
+  margin: rem(0) rem(0) rem(20) rem(0);
+}
+
+.title {
+  font-weight: 600;
+  font-size: fluid(32, 20);
+}
+
+.box {
+  display: grid;
+  gap: rem(15);
+
+  @include mobile-above {
+    grid-template-columns: repeat(auto-fill, minmax(rem(370), 1fr));
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}

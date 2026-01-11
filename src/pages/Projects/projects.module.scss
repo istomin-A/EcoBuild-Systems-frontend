@@ -1,0 +1,46 @@
+@use '../../shared/styles/' as *;
+
+.projects {
+  padding: fluid(50, 20) 0;
+}
+
+.title {
+  font-size: fluid(36, 28);
+  color: inherit;
+  margin: rem(0) rem(0) rem(20) rem(0);
+}
+
+.box {
+  display: grid;
+  gap: rem(15);
+
+  @include mobile-above {
+    grid-template-columns: repeat(auto-fill, minmax(rem(370), 1fr));
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: rem(250) 1fr;
+  gap: rem(15);
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filter {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.titleFilter {
+  font-size: fluid(20, 16);
+  margin: rem(0) rem(0) rem(15) rem(0);
+}

@@ -1,0 +1,13 @@
+@use '../../styles/index' as *;
+
+.rangeSlider {
+  width: 100%;
+  padding-inline: rem(8);
+}
+
+.values {
+  display: flex;
+  justify-content: space-between;
+  margin-top: rem(10);
+  font-size: fluid(18, 14);
+}

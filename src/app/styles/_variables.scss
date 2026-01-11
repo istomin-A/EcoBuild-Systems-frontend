@@ -1,0 +1,29 @@
+@use '../../shared/styles' as *;
+
+:root {
+  --font-family: 'Montserrat', sans-serif;
+
+  --container: #{rem(1500)};
+  --container-padding-x: #{rem(15)};
+
+  --border-radius: #{rem(15)};
+
+  --color-white: #fefefe;
+
+  --color-black: #0f0f0f;
+  --color-black-2: #2F3633;
+  --color-black-3: #858585;
+
+  --color-grey: #F2F2F2;
+  --color-grey-2: rgb(214, 212, 212);
+  --color-light-grey: #E6E6E6;
+
+  --color-text: #686868;
+  --color-text-light: #9b9b9b;
+
+  --color-button: #B9926B;
+  --color-button-active: #9b7a5a;
+
+  --color-dark-brown: #332210;
+  --color-dark-brown-2: #4e3d29;
+}

@@ -1,0 +1,20 @@
+@use '../../shared/styles/' as *;
+
+.wrapper {
+  display: flex;
+  gap: rem(20);
+}
+
+.page {
+  width: 100%;
+  padding-block: rem(20);
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+}
+
+.title {
+  font-weight: 700;
+  font-size: fluid(34, 24);
+  color: inherit;
+}

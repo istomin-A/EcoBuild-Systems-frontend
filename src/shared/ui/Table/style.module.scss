@@ -1,0 +1,31 @@
+@use '../../styles/index' as *;
+
+.tableWrapper {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: fluid(16, 14);
+  color: inherit;
+}
+
+.tableWrapper th {
+  border: rem(2) solid #d0d0d0;
+  background: #f4f4f4;
+  padding: rem(12);
+  text-align: left;
+  font-weight: 600;
+}
+
+.tableWrapper td {
+  border: rem(2) solid #ddd;
+  padding: rem(10);
+}
+
+.tableWrapper tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.tableWrapper tbody tr:hover {
+  background: #f1f7ff;
+  transition: background 0.2s;
+  cursor: pointer;
+}

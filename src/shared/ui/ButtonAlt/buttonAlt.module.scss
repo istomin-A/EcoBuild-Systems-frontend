@@ -1,0 +1,17 @@
+@use '../../../shared/styles' as *;
+
+.button {
+  display: inline-block;
+  text-align: center;
+  font-weight: 500;
+  font-size: rem(14);
+  background-color: var(--color-text);
+  border-radius: var(--border-radius);
+  padding: rem(10) rem(15);
+  color: var(--color-white);
+  transition: background-color 0.3s ease 0s;
+
+  @include hover {
+    background-color: var(--color-text-light);
+  }
+}
